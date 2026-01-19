@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Personas | NTT DATA</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    <span class="icon">👥</span>
+                    Generador de Personas
+                </h1>
+                <p class="subtitle">Sistema de generación aleatoria de datos de personas</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="controls">
+                <div class="control-group">
+                    <label for="cantidad">Cantidad de personas:</label>
+                    <input 
+                        type="number" 
+                        id="cantidad" 
+                        min="1" 
+                        max="100" 
+                        value="10"
+                        class="input-number"
+                    >
+                </div>
+                <button id="btnGenerar" class="btn-generate">
+                    <span class="btn-icon">🔄</span>
+                    Generar Personas
+                </button>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Generando personas...</p>
+            </div>
+
+            <div id="error" class="error-message hidden"></div>
+
+            <div id="estadisticas" class="stats hidden">
+                <div class="stat-item">
+                    <span class="stat-label">Total de personas:</span>
+                    <span id="totalPersonas" class="stat-value">0</span>
+                </div>
+            </div>
+
+            <div id="listaPersonas" class="person-grid"></div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2026 NTT DATA - Prueba Técnica</p>
+            <p class="footer-note">Datos generados usando <a href="https://randomuser.me" target="_blank">Random User Generator API</a></p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
